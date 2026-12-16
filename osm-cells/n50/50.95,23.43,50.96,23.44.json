@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.95,"west":23.43,"north":50.96,"east":23.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5470613061",50.95878,23.43581,"OSP Horodysko","amenity/fire_station"],["way/568656438",50.95885,23.43639,"","amenity/parking"]]}

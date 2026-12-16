@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.72,"west":18.52,"north":50.73,"east":18.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/433214848",50.72288,18.52931,"Orlen","amenity/fuel"],["node/2891413690",50.72292,18.527,"","emergency/fire_hydrant"]]}

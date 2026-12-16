@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.71,"west":20.03,"north":49.72,"east":20.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8528645396",49.71199,20.03792,"","historic/wayside_cross"],["way/401117568",49.71255,20.03888,"Ośrodek Zdrowia","amenity/doctors"]]}

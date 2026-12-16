@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.65,"west":19.49,"north":53.66,"east":19.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1196004098",53.65048,19.49246,"Dino","building/yes"],["node/12096505213",53.65068,19.49225,"","amenity/parcel_locker"]]}

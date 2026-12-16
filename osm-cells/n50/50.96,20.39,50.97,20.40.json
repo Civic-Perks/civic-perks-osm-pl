@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.96,"west":20.39,"north":50.97,"east":20.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13405877671",50.96793,20.39837,"","emergency/defibrillator"],["way/420909384",50.968,20.39838,"OSP Hucisko","amenity/fire_station"]]}

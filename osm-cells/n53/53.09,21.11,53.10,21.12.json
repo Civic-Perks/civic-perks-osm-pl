@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.09,"west":21.11,"north":53.1,"east":21.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/845441473",53.09678,21.11472,"","public_transport/platform"],["node/7887713972",53.0975,21.11501,"Przystanek na Kaleni","highway/bus_stop"]]}

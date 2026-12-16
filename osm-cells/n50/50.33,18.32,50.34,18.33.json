@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.33,"west":18.32,"north":50.34,"east":18.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1400251224",50.33595,18.32241,"","amenity/parking"],["way/1206541134",50.33934,18.32459,"","historic/bomb_crater"]]}

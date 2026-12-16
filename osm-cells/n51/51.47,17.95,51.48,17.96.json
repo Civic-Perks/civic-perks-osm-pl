@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.47,"west":17.95,"north":51.48,"east":17.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/299560272",51.47855,17.95171,"Cmentarz w Siedlikowie","landuse/cemetery"],["node/3273489341",51.47936,17.95552,"","emergency/fire_hydrant"]]}

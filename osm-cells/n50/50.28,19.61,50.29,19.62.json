@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.28,"west":19.61,"north":50.29,"east":19.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/903874131",50.28398,19.61022,"IMI International","landuse/industrial"],["node/10016813907",50.28736,19.61226,"","amenity/hunting_stand"]]}

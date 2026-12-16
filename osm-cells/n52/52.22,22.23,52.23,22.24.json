@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.22,"west":22.23,"north":52.23,"east":22.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1300085402",52.22078,22.23466,"","amenity/parking"],["node/10717327841",52.22137,22.23432,"","amenity/parcel_locker"]]}

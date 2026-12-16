@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.69,"west":23.29,"north":50.7,"east":23.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/542655335",50.69825,23.29952,"","amenity/parking"],["node/4691227089",50.69974,23.29274,"Squad Garage","shop/car_repair"]]}

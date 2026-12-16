@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.75,"west":23.59,"north":50.76,"east":23.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3698564841",50.75641,23.59303,"","amenity/parking"],["way/176953103",50.75679,23.59305,"Cmentarz parafialny","barrier/fence"]]}

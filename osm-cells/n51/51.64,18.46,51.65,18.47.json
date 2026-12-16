@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.64,"west":18.46,"north":51.65,"east":18.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8116641527",51.64693,18.46765,"NAFCOM - Stacja LPG","amenity/fuel"],["node/5219902509",51.64806,18.46027,"","emergency/fire_hydrant"]]}

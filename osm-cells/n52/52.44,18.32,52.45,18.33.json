@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.44,"west":18.32,"north":52.45,"east":18.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9187180191",52.44007,18.32409,"","public_transport/stop_position"],["way/1212650140",52.44427,18.3262,"","amenity/vehicle_inspection"]]}

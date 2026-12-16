@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.26,"west":22.12,"north":53.27,"east":22.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1071334991",53.26959,22.12464,"","amenity/parking"],["node/11389771090",53.26975,22.12835,"","amenity/sanitary_dump_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.49,"west":20.84,"north":50.5,"east":20.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2342590460",50.49478,20.8498,"Ośrodek Zdrowia","amenity/doctors"],["node/4590810876",50.49697,20.84588,"","emergency/fire_hydrant"]]}

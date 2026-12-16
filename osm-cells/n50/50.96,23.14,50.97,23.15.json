@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.96,"west":23.14,"north":50.97,"east":23.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/33021071",50.96654,23.14119,"Cmentarz komunalny","landuse/cemetery"],["node/11241018160",50.96896,23.14585,"","emergency/fire_hydrant"]]}

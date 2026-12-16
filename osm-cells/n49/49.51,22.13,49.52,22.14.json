@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.51,"west":22.13,"north":49.52,"east":22.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/363337442",49.51069,22.13451,"","man_made/reservoir_covered"],["node/3675088283",49.51793,22.13658,"","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.28,"west":18.74,"north":52.29,"east":18.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6276325429",52.28578,18.74116,"","emergency/fire_hydrant"],["way/283359310",52.28592,18.74996,"peron 2","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.13,"west":15.18,"north":52.14,"east":15.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5763983159",52.13057,15.18508,"","emergency/fire_hydrant"],["way/1138693889",52.13139,15.18444,"dawny cmentarz","landuse/cemetery"]]}

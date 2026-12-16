@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.14,"west":16.92,"north":54.15,"east":16.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12345963662",54.14124,16.92905,"","amenity/hunting_stand"],["way/193363853",54.14948,16.92289,"Jezioro Darnowskie","natural/water"]]}

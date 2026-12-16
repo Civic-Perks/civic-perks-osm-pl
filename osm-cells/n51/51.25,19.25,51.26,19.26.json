@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.25,"west":19.25,"north":51.26,"east":19.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/656555751",51.25133,19.25816,"","man_made/goods_conveyor"],["node/1904128722",51.25881,19.25817,"Przystanek Karolów","highway/bus_stop"]]}

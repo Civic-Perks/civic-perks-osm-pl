@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.17,"west":18.51,"north":52.18,"east":18.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3603245468",52.17333,18.51176,"Bar Pod Jeleniem","amenity/restaurant"],["way/383671136",52.17391,18.51205,"","amenity/parking"]]}

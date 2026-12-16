@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.15,"west":18.45,"north":51.16,"east":18.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2560677072",51.15068,18.45779,"","emergency/fire_hydrant"],["way/249078596",51.15263,18.45693,"Cmentarz parafialny","landuse/cemetery"]]}

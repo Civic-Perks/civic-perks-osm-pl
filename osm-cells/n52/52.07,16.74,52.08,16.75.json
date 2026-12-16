@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.07,"west":16.74,"north":52.08,"east":16.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/534891124",52.07751,16.74837,"OSP Spytkówki","amenity/fire_station"],["node/14091427701",52.0776,16.74845,"","emergency/defibrillator"]]}

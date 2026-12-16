@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.51,"west":18.2,"north":51.52,"east":18.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/896206862",51.51776,18.20833,"","amenity/fuel"],["node/9381852999",51.51792,18.20794,"","amenity/parcel_locker"]]}

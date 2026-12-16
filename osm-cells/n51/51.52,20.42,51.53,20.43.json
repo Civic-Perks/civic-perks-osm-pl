@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.52,"west":20.42,"north":51.53,"east":20.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/850841562",51.52944,20.42843,"OSP Brudzewice","amenity/fire_station"],["node/3808134677",51.52969,20.4285,"","emergency/fire_hydrant"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.98,"west":17,"north":52.99,"east":17.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4523043518",52.98165,17.00068,"","emergency/fire_hydrant"],["way/1341044101",52.98205,17.00133,"Cmentarz grzebalny","landuse/cemetery"]]}

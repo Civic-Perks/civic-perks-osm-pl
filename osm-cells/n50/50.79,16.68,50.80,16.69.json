@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.79,"west":16.68,"north":50.8,"east":16.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/325013281",50.79821,16.68188,"Transformator","building/yes"],["node/10542721074",50.79945,16.68679,"","public_transport/stop_position"]]}

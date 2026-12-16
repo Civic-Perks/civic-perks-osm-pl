@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.22,"west":22.57,"north":52.23,"east":22.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9685702220",52.22591,22.57081,"","emergency/fire_hydrant"],["way/865897563",52.22598,22.57045,"OSP Stara Wieś","amenity/fire_station"]]}

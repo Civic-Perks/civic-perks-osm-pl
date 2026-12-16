@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.67,"west":16.22,"north":51.68,"east":16.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12620845136",51.67056,16.22508,"","amenity/hunting_stand"],["way/1120604017",51.67852,16.22874,"Dawny cmentarz","landuse/cemetery"]]}

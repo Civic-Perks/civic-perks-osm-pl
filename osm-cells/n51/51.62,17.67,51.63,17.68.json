@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.62,"west":17.67,"north":51.63,"east":17.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/309885714",51.62891,17.67003,"PHU Transmet","landuse/industrial"],["node/5100665225",51.6298,17.67224,"","emergency/fire_hydrant"]]}

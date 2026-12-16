@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.77,"west":19.11,"north":51.78,"east":19.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10966208902",51.77829,19.11807,"","emergency/fire_hydrant"],["way/736324213",51.77842,19.11823,"OSP Jerwonice","amenity/fire_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.24,"west":20.35,"north":50.25,"east":20.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6443859213",50.24074,20.35938,"","amenity/parking"],["way/385770455",50.24463,20.35686,"OSP Kadzice","amenity/fire_station"]]}

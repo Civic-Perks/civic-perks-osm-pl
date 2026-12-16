@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.14,"west":16.93,"north":54.15,"east":16.94},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12345963663",54.14146,16.93723,"","amenity/hunting_stand"],["way/840236069",54.14782,16.93194,"stary cmentarz","landuse/cemetery"]]}

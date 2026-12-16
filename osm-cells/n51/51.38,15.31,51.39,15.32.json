@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.38,"west":15.31,"north":51.39,"east":15.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12345691567",51.38091,15.31121,"","amenity/hunting_stand"],["way/488606687",51.38949,15.31736,"","man_made/embankment"]]}

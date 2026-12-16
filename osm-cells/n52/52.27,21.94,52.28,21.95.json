@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.27,"west":21.94,"north":52.28,"east":21.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/865885210",52.27317,21.94753,"OSP Podsusze","amenity/fire_station"],["node/3227778939",52.27346,21.94767,"","emergency/fire_hydrant"]]}

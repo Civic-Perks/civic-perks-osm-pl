@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.89,"west":18.07,"north":51.9,"east":18.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/306548221",51.89247,18.07468,"Cmentarz parafialny","landuse/cemetery"],["node/7783011233",51.89894,18.07411,"","historic/wayside_shrine"]]}

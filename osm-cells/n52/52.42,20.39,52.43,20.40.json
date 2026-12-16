@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.42,"west":20.39,"north":52.43,"east":20.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/107243816",52.42095,20.39693,"Cmentarz Parafialny","landuse/cemetery"],["node/9749657462",52.42106,20.39665,"Jan Kowalski","historic/tomb"]]}

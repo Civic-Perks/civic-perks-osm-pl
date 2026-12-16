@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.1,"west":18.78,"north":53.11,"east":18.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/687550404",53.10129,18.79,"","amenity/parking"],["node/4424264891",53.10261,18.78935,"Przystanek autobusowy PKS","highway/bus_stop"]]}

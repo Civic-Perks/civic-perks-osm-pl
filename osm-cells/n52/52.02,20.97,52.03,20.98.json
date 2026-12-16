@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.02,"west":20.97,"north":52.03,"east":20.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1268023947",52.02328,20.97457,"","amenity/parking"],["way/757457018",52.02759,20.97833,"Cmentarz wojenny 1915","landuse/cemetery"]]}

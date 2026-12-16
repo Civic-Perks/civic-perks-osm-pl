@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.45,"west":22.26,"north":52.46,"east":22.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3834993548",52.45318,22.26036,"","amenity/fire_station"],["node/9132261939",52.45522,22.26197,"","historic/wayside_shrine"]]}

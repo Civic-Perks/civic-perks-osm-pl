@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.77,"west":16.79,"north":51.78,"east":16.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/754634497",51.77403,16.79412,"oczyszczalnia ścieków","building/yes"],["node/5988962893",51.77415,16.79438,"","emergency/fire_hydrant"]]}

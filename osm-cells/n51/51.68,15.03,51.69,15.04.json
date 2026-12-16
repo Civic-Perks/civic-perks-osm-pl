@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.68,"west":15.03,"north":51.69,"east":15.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/377436478",51.68679,15.03015,"Stary cmentarz","landuse/cemetery"],["node/8128971682",51.68685,15.03028,"","historic/tomb"]]}

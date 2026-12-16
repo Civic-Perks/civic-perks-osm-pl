@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.93,"west":22.19,"north":49.94,"east":22.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/355748535",49.93324,22.19346,"","amenity/bicycle_parking"],["node/12879805014",49.93327,22.19392,"","historic/wayside_shrine"]]}

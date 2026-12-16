@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.73,"west":16.9,"north":50.74,"east":16.91},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8726113556",50.73005,16.90375,"","amenity/hunting_stand"],["node/10177884485",50.73049,16.90704,"","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.84,"west":16.01,"north":52.85,"east":16.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/839954092",52.84314,16.01483,"stary cmentarz","landuse/cemetery"],["node/7838079565",52.84325,16.01469,"","historic/wayside_cross"]]}

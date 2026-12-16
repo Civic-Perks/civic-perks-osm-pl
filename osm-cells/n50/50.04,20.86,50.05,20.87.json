@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.04,"west":20.86,"north":50.05,"east":20.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/431297476",50.04412,20.86497,"kopalnia piasku","landuse/quarry"],["node/4402419561",50.04702,20.86649,"","emergency/fire_hydrant"]]}

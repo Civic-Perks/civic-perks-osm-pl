@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.18,"west":19.73,"north":50.19,"east":19.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12607969595",50.18677,19.73963,"","emergency/defibrillator"],["node/3235224772",50.18678,19.73958,"OSP Łazy","amenity/fire_station"]]}

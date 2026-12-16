@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.42,"west":16,"north":52.43,"east":16.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8808579822",52.42554,16.00847,"","historic/wayside_shrine"],["way/391641587",52.42992,16.00824,"cmentarz ewangelicki","landuse/cemetery"]]}

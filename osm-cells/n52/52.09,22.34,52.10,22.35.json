@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.09,"west":22.34,"north":52.1,"east":22.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13506820958",52.09176,22.34567,"","amenity/parcel_locker"],["node/9509890419",52.09195,22.34449,"","emergency/fire_hydrant"]]}

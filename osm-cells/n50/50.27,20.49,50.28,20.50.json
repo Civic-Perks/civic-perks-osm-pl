@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.27,"west":20.49,"north":50.28,"east":20.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/327035657",50.27201,20.49509,"","man_made/wastewater_plant"],["node/4599840251",50.27216,20.4935,"","emergency/fire_hydrant"]]}

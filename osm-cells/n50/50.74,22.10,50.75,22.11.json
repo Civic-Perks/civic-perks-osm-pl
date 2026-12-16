@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.74,"west":22.1,"north":50.75,"east":22.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/480595392",50.74868,22.10288,"Max Auto","amenity/fuel"],["node/13603635674",50.74878,22.10279,"","amenity/car_wash"]]}

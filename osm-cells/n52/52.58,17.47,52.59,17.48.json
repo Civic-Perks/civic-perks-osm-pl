@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.58,"west":17.47,"north":52.59,"east":17.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14225809701",52.58157,17.47491,"","emergency/defibrillator"],["way/1434974567",52.58181,17.47528,"","amenity/school"]]}

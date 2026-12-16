@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.49,"west":19.75,"north":50.5,"east":19.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1104780075",50.49345,19.75386,"Wierzbica","landuse/residential"],["node/3668312454",50.49384,19.75227,"","emergency/fire_hydrant"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.6,"west":19.45,"north":51.61,"east":19.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12106831508",51.60621,19.45078,"","emergency/fire_hydrant"],["way/149721807",51.60639,19.45342,"Cmentarz Ewangelicki","landuse/cemetery"]]}

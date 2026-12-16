@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.8,"west":15.79,"north":52.81,"east":15.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12522939795",52.8,15.79382,"","amenity/parking"],["node/12522956463",52.80305,15.79509,"OSP Trzebicz Nowy","amenity/fire_station"]]}

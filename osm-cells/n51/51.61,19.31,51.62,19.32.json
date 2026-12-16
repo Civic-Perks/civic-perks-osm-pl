@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.61,"west":19.31,"north":51.62,"east":19.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1826445101",51.61416,19.31894,"","amenity/parking"],["node/6337495090",51.61993,19.31129,"zbiornik ppoż.","emergency/water_tank"]]}
