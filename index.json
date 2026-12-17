@@ -4,7 +4,7 @@
   "iso": "PL",
   "name": "Poland"
  },
- "at": "2026-12-17T03:22:04Z",
+ "at": "2026-12-17T19:52:47Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -1508,9 +1508,9 @@
  },
  "transport": {
   "schema": "civic-perks.osm-transport/country/1",
-  "at": "2026-12-17T03:22:04Z",
+  "at": "2026-12-17T19:52:47Z",
   "count": 268766,
-  "routes": 14361,
+  "routes": 14483,
   "parts": 40,
   "routeParts": 16,
   "index": "transport/index.json"
